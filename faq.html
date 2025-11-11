@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linotech Group - FAQ</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1>Linotech Group</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact / Get a Quote</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero faq-hero">
+        <div class="hero-overlay">
+            <div class="hero-text">
+                <h2>Frequently Asked Questions</h2>
+                <p>We’ve compiled some of the most common questions our clients ask about our services.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="faq-container">
+
+            <div class="faq-card">
+                <button class="faq-question">What areas do you serve?</button>
+                <div class="faq-answer">
+                    <p>We are based in Johannesburg but provide construction, renovation, and remodeling services all over South Africa.</p>
+                </div>
+            </div>
+
+            <div class="faq-card">
+                <button class="faq-question">Do you provide free quotes?</button>
+                <div class="faq-answer">
+                    <p>Yes! We offer free, no-obligation quotes for all our services. Simply fill out our contact form or call us.</p>
+                </div>
+            </div>
+
+            <div class="faq-card">
+                <button class="faq-question">How long does a typical project take?</button>
+                <div class="faq-answer">
+                    <p>The timeline depends on the project type and size. After assessing your requirements, we provide an estimated completion time.</p>
+                </div>
+            </div>
+
+            <div class="faq-card">
+                <button class="faq-question">Are your workers insured and qualified?</button>
+                <div class="faq-answer">
+                    <p>Absolutely. All our teams are fully qualified, experienced, and safety-compliant.</p>
+                </div>
+            </div>
+
+            <div class="faq-card">
+                <button class="faq-question">What types of remodeling do you handle?</button>
+                <div class="faq-answer">
+                    <p>We specialize in kitchen and bathroom remodeling, custom home building, and full-scale renovations.</p>
+                </div>
+            </div>
+
+            <div class="faq-card">
+                <button class="faq-question">Do you offer maintenance after project completion?</button>
+                <div class="faq-answer">
+                    <p>Yes. We provide ongoing support and advice to ensure your construction or renovation project stays in top condition.</p>
+                </div>
+            </div>
+
+            <div class="faq-card">
+                <button class="faq-question">How do I start a project with Linotech Group?</button>
+                <div class="faq-answer">
+                    <p>Simply reach out via our <a href="contact.html">contact page</a> or call us directly to discuss your project and get a quote.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2025 Linotech Group. All rights reserved.
+    </footer>
+
+    <!-- FAQ Accordion Script -->
+    <script>
+        const faqs = document.querySelectorAll('.faq-question');
+        faqs.forEach(faq => {
+            faq.addEventListener('click', () => {
+                faq.classList.toggle('active');
+                const answer = faq.nextElementSibling;
+                if (faq.classList.contains('active')) {
+                    answer.style.maxHeight = answer.scrollHeight + 'px';
+                } else {
+                    answer.style.maxHeight = 0;
+                }
+            });
+        });
+    </script>
+</body>
+</html>
